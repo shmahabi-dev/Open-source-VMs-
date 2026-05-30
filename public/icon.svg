@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <radialGradient id="grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </radialGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#3b82f6" opacity="0.1" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded Base Card -->
+  <rect width="512" height="512" rx="112" fill="url(#grad)" />
+  <!-- Circuit Grid Grid Trace -->
+  <rect x="32" y="32" width="448" height="448" rx="80" stroke="url(#glow)" stroke-width="6" fill="none" opacity="0.4" />
+  
+  <!-- Outer Silicon Package Frame -->
+  <rect x="112" y="112" width="288" height="288" rx="40" fill="#0f172a" stroke="#475569" stroke-width="12" />
+  <!-- Center Core Silicon Die -->
+  <rect x="176" y="176" width="160" height="160" rx="16" fill="none" stroke="#3b82f6" stroke-width="16" />
+  
+  <!-- Circuit Pins Pin Layout -->
+  <!-- Top Pins -->
+  <rect x="160" y="80" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="208" y="80" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="256" y="80" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="304" y="80" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="352" y="80" width="16" height="32" rx="4" fill="#64748b" />
+  
+  <!-- Bottom Pins -->
+  <rect x="160" y="400" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="208" y="400" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="256" y="400" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="304" y="400" width="16" height="32" rx="4" fill="#64748b" />
+  <rect x="352" y="400" width="16" height="32" rx="4" fill="#64748b" />
+
+  <!-- Left Pins -->
+  <rect x="80" y="160" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="80" y="208" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="80" y="256" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="80" y="304" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="80" y="352" width="32" height="16" rx="4" fill="#64748b" />
+
+  <!-- Right Pins -->
+  <rect x="400" y="160" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="400" y="208" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="400" y="256" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="400" y="304" width="32" height="16" rx="4" fill="#64748b" />
+  <rect x="400" y="352" width="32" height="16" rx="4" fill="#64748b" />
+
+  <!-- Glow effect inside -->
+  <circle cx="256" cy="256" r="48" fill="#3b82f6" filter="blur(8px)" opacity="0.6" />
+  <!-- VM Inner Symbol -->
+  <path d="M224 224 H288 V288 H224 Z" fill="none" stroke="#60a5fa" stroke-width="8" stroke-linejoin="round" />
+  <path d="M210 210 L224 224" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" />
+  <path d="M302 210 L288 224" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" />
+  <path d="M210 302 L224 288" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" />
+  <path d="M302 302 L288 288" stroke="#60a5fa" stroke-width="8" stroke-linecap="round" />
+</svg>

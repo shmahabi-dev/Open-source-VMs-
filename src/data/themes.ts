@@ -1,0 +1,60 @@
+import { AppTheme } from '../types';
+
+export const APP_THEMES: AppTheme[] = [
+  {
+    name: 'Classic VM Blue',
+    primaryClass: 'bg-blue-600',
+    textClass: 'text-blue-600',
+    accentClass: 'border-blue-500 focus:ring-blue-500',
+    hoverClass: 'hover:bg-blue-50',
+    hex: '#2563eb',
+  },
+  {
+    name: 'Emerald Terminal',
+    primaryClass: 'bg-emerald-600',
+    textClass: 'text-emerald-600',
+    accentClass: 'border-emerald-500 focus:ring-emerald-500',
+    hoverClass: 'hover:bg-emerald-50',
+    hex: '#059669',
+  },
+  {
+    name: 'Modern Indigo',
+    primaryClass: 'bg-indigo-600',
+    textClass: 'text-indigo-600',
+    accentClass: 'border-indigo-500 focus:ring-indigo-500',
+    hoverClass: 'hover:bg-indigo-50',
+    hex: '#4f46e5',
+  },
+  {
+    name: 'Cyberpunk Cyan',
+    primaryClass: 'bg-cyan-500',
+    textClass: 'text-cyan-500',
+    accentClass: 'border-cyan-400 focus:ring-cyan-500',
+    hoverClass: 'hover:bg-cyan-50',
+    hex: '#06b6d4',
+  },
+  {
+    name: 'Retro Orange',
+    primaryClass: 'bg-amber-600',
+    textClass: 'text-amber-600',
+    accentClass: 'border-amber-500 focus:ring-amber-500',
+    hoverClass: 'hover:bg-amber-50',
+    hex: '#d97706',
+  },
+  {
+    name: 'Rose Quartz',
+    primaryClass: 'bg-rose-600',
+    textClass: 'text-rose-600',
+    accentClass: 'border-rose-500 focus:ring-rose-500',
+    hoverClass: 'hover:bg-rose-50',
+    hex: '#e11d48',
+  },
+  {
+    name: 'Nordic Slate',
+    primaryClass: 'bg-slate-700',
+    textClass: 'text-slate-700',
+    accentClass: 'border-slate-600 focus:ring-slate-600',
+    hoverClass: 'hover:bg-slate-100',
+    hex: '#334155',
+  },
+];

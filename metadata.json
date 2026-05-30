@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Machine Manager",
+  "description": "An open-source virtual machine manager simulating Windows 1 to 11 on Mac and iOS with ISO servers and custom theme colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
